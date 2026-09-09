@@ -1,0 +1,11 @@
+# Never commit: holds a live Twenty API key
+.env
+
+# Runtime state: maps lead ids to the record ids created in your workspace
+state.json
+
+# Your real sheet exports. Only the *.sample.csv files are tracked.
+data/*.csv
+!data/*.sample.csv
+
+node_modules/

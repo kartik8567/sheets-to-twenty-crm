@@ -1,0 +1,6 @@
+Logged At,Lead ID,Name,Phone,Attempt #,Rep,Channel,Direction,Outcome,Duration (min),Remark,Recording,Next Follow-up,Next Action,Stage After,Updated At,Source
+8/25/2026 19:56:49,L0003,Rohan Desai,9930000003,,system,System,Inbound,Re-enquiry,,Also enquired: syllabus-agentic-ai,,,,,9/7/2026 14:03:17,sync
+8/28/2026 10:12:03,L0002,Priya Nair,9840000002,2,rep-1,Call,Outbound,Connected,6,Asked for the fee structure and EMI options,,11-Sep-2026 11:00,Send quote,Contacted,9/7/2026 14:03:17,manual
+9/1/2026 15:40:22,L0005,Vikram Shetty,9880000005,4,rep-2,Call,Outbound,Connected,12,Confirmed the weekend batch and paid the deposit,,,Onboarding,Won,9/7/2026 14:03:17,manual
+9/3/2026 09:18:47,L0006,Nikhil Raut,9811000006,1,rep-1,Call,Outbound,No answer,0,Time zone mismatch — retry in his morning,,14-Sep-2026 09:30,Retry call,Contacted,9/7/2026 14:03:17,manual
+9/4/2026 11:02:10,L0008,Karan Bhatia,9930000008,3,rep-2,Call,Outbound,Connected,8,Budget not approved this quarter,,,,Lost,9/7/2026 14:03:17,manual
